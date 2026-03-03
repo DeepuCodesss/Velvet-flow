@@ -18,7 +18,7 @@
    └─────────────────────────────────────────────────────────┘ */
 
 const RAZORPAY_KEY_ID = 'rzp_test_REPLACE_WITH_YOUR_KEY';
-const BACKEND_URL     = 'https://YOUR_BACKEND_URL_HERE';   // e.g. https://velvetflow-api.onrender.com
+const BACKEND_URL     = 'http://localhost:4000';   // e.g. https://velvetflow-api.onrender.com
 
 /* ── PRODUCTS ─────────────────────────────────────────────── */
 const PRODUCTS = [
