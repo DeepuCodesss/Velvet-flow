@@ -17,8 +17,8 @@
    │    .com) and paste it below                             │
    └─────────────────────────────────────────────────────────┘ */
 
-const RAZORPAY_KEY_ID = 'rzp_test_REPLACE_WITH_YOUR_KEY';
-const BACKEND_URL     = 'http://localhost:4000';   // e.g. https://velvetflow-api.onrender.com
+const RAZORPAY_KEY_ID = 'rzp_test_SMfFzQh1V6j3ur';
+const BACKEND_URL     = 'https://velvet-flow.onrender.com';   // e.g. https://velvetflow-api.onrender.com
 
 /* ── PRODUCTS ─────────────────────────────────────────────── */
 const PRODUCTS = [
